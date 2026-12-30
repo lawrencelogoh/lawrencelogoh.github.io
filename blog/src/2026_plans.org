@@ -10,7 +10,7 @@ A healthy mind resides in a health body
 The name of the game this year, is execution.
 
 I'll update this page as things get done.
-/Last updated: 08-07-2026/
+/Last updated: 30-12-2026/
 
 * Health
 My health is the main priority this year. I suspect it'll make
@@ -24,6 +24,12 @@ everything else easier. Let's see if I'm right.
 - April: 124.6KG
 - May: 124.4KG
 - June: 123.8KG
+- July: 124.2KG
+- August: 123KG
+- September: 122.1KG
+- October: 124.1KG
+- November: 123.6KG
+- December: 123.9KG
 ** Actions
 *** DONE Add 10 weight-loss–friendly recipes to the recipe book [10/10]
 *** DOING Exercise for at least 30 minutes daily [69/300]
@@ -79,7 +85,7 @@ I want to continue where I left off last year. The only difference is
 that I won't be actively pursuing romantic relationships.
 
 ** Actions
-*** DOING Go out with friends at least ten times [3/10]
+*** DOING Go out with friends at least ten times [5/10]
 * Finances
 This year I want to 5x my income.
 
@@ -96,10 +102,10 @@ There are some books I want to read this year that aren't necessarily
 connected to any of my goals. I just found them interesting.
 
 ** Goals
-*** DOING Read "Nausea"
+*** DONE Read "Nausea"
+*** DOING Read "What You Are Looking For Is in the Library"
 *** TODO Read "The Wretched of the Earth"
 *** TODO Read "The Sex Lives of African Women"
-*** TODO Read "What You Are Looking For Is in the Library"
 *** TODO Read "Vagabonds!"
 *** TODO Read "Necessary Fiction"
 *** TODO Read "Christian Atheism"

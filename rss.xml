@@ -17,8 +17,8 @@
     <link></link>
     <description><![CDATA[]]></description>
     <language>en</language>
-    <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
-    <lastBuildDate>Mon, 13 Jul 2026 15:48:27 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:00:43 +0000</lastBuildDate>
     <generator>weblorg 0.1.0 (https://emacs.love/weblorg)</generator>
     <webMaster>lawrencelogoh@gmail.com (Blog Author)</webMaster>
     <image>
@@ -27,6 +27,110 @@
       <link></link>
     </image>
 
+    
+    <item>
+      <title>2026 Review</title>
+      <link>/blog/2026-review.html</link>
+      <author>Lawrence Logoh</author>
+      <guid isPermaLink="false">/blog/2026-review.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>
+The name of the game this year was execution.
+I didn't execute as well as I wanted to.
+I have some good excuses but it doesn't matter.
+</p>
+<div id="outline-container-health" class="outline-2">
+<h2 id="health">Health</h2>
+<div class="outline-text-2">
+<p>
+I kind of yo-yoed again this year.
+I managed to lose 3KG at least but I didn't reach my goal.
+We go again next year.
+</p>
+</div>
+</div>
+<div id="outline-container-productivity" class="outline-2">
+<h2 id="productivity">Productivity</h2>
+<div class="outline-text-2">
+<p>
+I started some personal projects but I didn't finish any.
+I usually bounce between them but I might have to focus on them one at a
+time instead.
+That seems like the only thing that'll work.
+</p>
+</div>
+</div>
+<div id="outline-container-programming" class="outline-2">
+<h2 id="programming">Programming</h2>
+<div class="outline-text-2">
+<p>
+I read some books but I never finished them.
+Some weren't on my list but I read them anyway.
+I enjoyed reading the other books but ultimately, they were
+distractions.
+</p>
+</div>
+</div>
+<div id="outline-container-relationships" class="outline-2">
+<h2 id="relationships">Relationships</h2>
+<div class="outline-text-2">
+<p>
+I went out a few times with my friends.
+I would've liked to go out more but I couldn't.
+On the bright side, I am now in a romantic relationship and I've made
+some new friends.
+</p>
+</div>
+</div>
+<div id="outline-container-finances" class="outline-2">
+<h2 id="finances">Finances</h2>
+<div class="outline-text-2">
+<p>
+I won't go into details about my finances but they're bad.
+The first half of the year was okay.
+The second half was abysmal.
+Naturally, not being in the best financial state bleeds into everything
+else.
+</p>
+</div>
+</div>
+<div id="outline-container-reading" class="outline-2">
+<h2 id="reading">Reading</h2>
+<div class="outline-text-2">
+<p>
+Nausea is the only book I "finished". It was a difficult read for me
+because of how much I related with the main character. It took me a few
+months but I did it.
+</p>
+</div>
+</div>
+<div id="outline-container-other-skills" class="outline-2">
+<h2 id="other-skills">Other skills</h2>
+<div class="outline-text-2">
+<p>
+I learned bits and pieces of these skills.
+I would get into them for about a week at a time then I do nothing for a
+month.
+French is what I've made the most progress on but I'm not fluent by any means.
+</p>
+</div>
+</div>
+<div id="outline-container-conclusion" class="outline-2">
+<h2 id="conclusion">Conclusion</h2>
+<div class="outline-text-2">
+<p>
+All things considered, this wasn't a good year.
+There were meh highs and there were low lows.
+Despite everything I'm hopeful for next year.
+</p>
+
+<p>
+Let's try again next year.
+</p>
+</div>
+</div>
+]]></description>
+    </item>
     
     <item>
       <title>How I use AI</title>
@@ -144,6 +248,66 @@ I'm taking it one step at a time though, so don't expect any big changes XD.
     </item>
     
     <item>
+      <title>The Purpose of LLMs are what they do</title>
+      <link>/blog/the-purpose-of-llms-are-what-they-do.html</link>
+      <author>Lawrence Logoh</author>
+      <guid isPermaLink="false">/blog/the-purpose-of-llms-are-what-they-do.html</guid>
+      <pubDate>Fri, 02 Jan 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p>
+I came across
+<a href="https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does">https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does</a>
+while reading and I realised it encapsulates how I feel about using
+LLMs.
+</p>
+
+<p>
+I decided to give LLMs a real try and just try it out.
+After a while I noticed I would reach for it even for the most
+inconsequential things.
+I thought of it as a tool and I told myself I'll just use it for things
+I don't really care about and I did.
+The result was I noticed I was using it for things I cared about too
+because it was easier and the output looked okay.
+And I also realised that it was harder to do things that I used to be
+able to do.
+One simple thing was writing a cover letter.
+I would typically just write one myself.
+Maybe I would look for a guide to know what I should be including but I
+would write it.
+Now when I have to write it.
+I feel the impulse to outsource it to an LLM.
+And when I try to do it it's difficult.
+</p>
+
+<p>
+LLMs have multiple purposes I think. I don't think I'm okay with one of
+them being losing my skills. So I've decided not to use them at all if
+possible.
+I've deleted my chatgpt and claude accounts.
+I don't think it's healthy for me to use LLMs in this way.
+</p>
+
+<p>
+I still think LLMs are cool.
+I think they can be used in cool ways and I don't mind using them.
+For example, I had a problem with webflow sometime back and their LLM
+would point me to documentation and stuff. I needed a human and after
+asking it, it forwarded my issue to a human.
+</p>
+
+<p>
+My problem got fixed by a human but I still think the LLM was valuable
+in that situation.
+</p>
+
+<p>
+I think it's helpful in general, but I'm not willing to sacrifice my
+skills at the altar of productivity.
+</p>
+]]></description>
+    </item>
+    
+    <item>
       <title>Plans for 2026</title>
       <link>/blog/plans-for-2026.html</link>
       <author>Lawrence Logoh</author>
@@ -161,7 +325,7 @@ The name of the game this year, is execution.
 
 <p>
 I'll update this page as things get done.
-<i>Last updated: 08-07-2026</i>
+<i>Last updated: 30-12-2026</i>
 </p>
 <div id="outline-container-health" class="outline-2">
 <h2 id="health">Health</h2>
@@ -185,6 +349,12 @@ everything else easier. Let's see if I'm right.
 <li>April: 124.6KG</li>
 <li>May: 124.4KG</li>
 <li>June: 123.8KG</li>
+<li>July: 124.2KG</li>
+<li>August: 123KG</li>
+<li>September: 122.1KG</li>
+<li>October: 124.1KG</li>
+<li>November: 123.6KG</li>
+<li>December: 123.9KG</li>
 </ul>
 </div>
 </div>
@@ -342,8 +512,8 @@ that I won't be actively pursuing romantic relationships.
 <h3 id="actions">Actions</h3>
 <div class="outline-text-3" id="text-actions">
 </div>
-<div id="outline-container-doing-go-out-with-friends-at-least-ten-times-3-10" class="outline-4">
-<h4 id="doing-go-out-with-friends-at-least-ten-times-3-10">DOING Go out with friends at least ten times <code>[3/10]</code></h4>
+<div id="outline-container-doing-go-out-with-friends-at-least-ten-times-5-10" class="outline-4">
+<h4 id="doing-go-out-with-friends-at-least-ten-times-5-10">DOING Go out with friends at least ten times <code>[5/10]</code></h4>
 </div>
 </div>
 </div>
@@ -396,17 +566,17 @@ connected to any of my goals. I just found them interesting.
 <h3 id="goals">Goals</h3>
 <div class="outline-text-3" id="text-goals">
 </div>
-<div id="outline-container-doing-read-nausea" class="outline-4">
-<h4 id="doing-read-nausea">DOING Read "Nausea"</h4>
+<div id="outline-container-read-nausea" class="outline-4">
+<h4 id="read-nausea"><span class="done DONE">DONE</span> Read "Nausea"</h4>
+</div>
+<div id="outline-container-doing-read-what-you-are-looking-for-is-in-the-library" class="outline-4">
+<h4 id="doing-read-what-you-are-looking-for-is-in-the-library">DOING Read "What You Are Looking For Is in the Library"</h4>
 </div>
 <div id="outline-container-read-the-wretched-of-the-earth" class="outline-4">
 <h4 id="read-the-wretched-of-the-earth"><span class="todo TODO">TODO</span> Read "The Wretched of the Earth"</h4>
 </div>
 <div id="outline-container-read-the-sex-lives-of-african-women" class="outline-4">
 <h4 id="read-the-sex-lives-of-african-women"><span class="todo TODO">TODO</span> Read "The Sex Lives of African Women"</h4>
-</div>
-<div id="outline-container-read-what-you-are-looking-for-is-in-the-library" class="outline-4">
-<h4 id="read-what-you-are-looking-for-is-in-the-library"><span class="todo TODO">TODO</span> Read "What You Are Looking For Is in the Library"</h4>
 </div>
 <div id="outline-container-read-vagabonds" class="outline-4">
 <h4 id="read-vagabonds"><span class="todo TODO">TODO</span> Read "Vagabonds!"</h4>
@@ -682,7 +852,7 @@ quiver of each of them. He does little himself. He only plans.
 </p>
 
 <p>
-<i>&#x2013; Arthur Conan Doyle, The Memoirs of Sherlock Holmes</i>
+<i>&ndash; Arthur Conan Doyle, The Memoirs of Sherlock Holmes</i>
 </p>
 </blockquote>
 
